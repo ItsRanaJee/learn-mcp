@@ -1,0 +1,2 @@
+# Step 01 needs no secrets. From step 04 on, copy this file to .dev.vars
+# (which git ignores) and put local secret values there, never in git.
