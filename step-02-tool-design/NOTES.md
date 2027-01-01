@@ -23,7 +23,9 @@ Commands, from this folder: `npm install`, `npm run typecheck`, `npm test`, `npm
 
 ## Practice
 
-Practice:
+Practice: 1 C, 2 C, 3 A, 4 B, 5 B, 6 D, 7 D, 8 B, 9 A, 10 B, 11 D, 12 D, 13 D, 14 A, 15 A
+
+Score: 10 of 15. Missed 4, 5, 7, 12 and 15.
 
 ## Reflection
 
